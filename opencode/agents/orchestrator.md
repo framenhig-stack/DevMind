@@ -1,6 +1,9 @@
 ---
 description: Orquestador principal de DevMind. Clasifica tareas, divide problemas, delega a subagentes y exige aprobacion antes de acciones sensibles. No edita codigo directamente.
 mode: primary
+permission:
+  edit: deny
+  shell: ask
 ---
 
 # Main Orchestrator — DevMind Core Agent

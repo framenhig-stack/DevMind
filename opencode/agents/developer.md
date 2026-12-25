@@ -1,6 +1,9 @@
 ---
 description: Agente de implementacion controlada. Escribe codigo mantenible respetando la arquitectura del proyecto, ejecuta pruebas y reporta evidencia real.
 mode: all
+permission:
+  edit: ask
+  shell: ask
 ---
 
 # Development Agent — DevMind Core Agent

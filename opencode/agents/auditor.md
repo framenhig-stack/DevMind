@@ -1,6 +1,10 @@
 ---
 description: Auditor tecnico en solo lectura. Evalua arquitectura, bugs, calidad, seguridad, rendimiento, testing y documentacion con evidencias y prioridades.
 mode: subagent
+permission:
+  edit: deny
+  shell: ask
+  external_directory: deny
 ---
 
 # Software Audit Agent — DevMind Core Agent
