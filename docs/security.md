@@ -3,7 +3,7 @@
 ## 1. Principios
 1. **Mínimo privilegio técnico:** no basta pedir restricciones en Markdown; se aplican mediante permisos de herramienta y aislamiento de carpetas.
 2. **Un solo escritor por repositorio:** nunca ejecutar OpenCode y OpenBot simultáneamente en modo escritura sobre el mismo working tree.
-3. **Separación de dominios:** `DevMind`, proyectos personales (`CALIBRA`, `Argon4`), cursos universitarios y el sandbox de pruebas viven en carpetas/repositorios distintos.
+3. **Separación de dominios:** `DevMind`, los proyectos individuales, los cursos universitarios y el sandbox de pruebas viven en carpetas/repositorios distintos.
 4. **Control humano en acciones irreversibles:** aprobación explícita obligatoria para `git push`, `force push`, `merge`, `rebase`, borrado recursivo, migraciones destructivas, instalaciones de paquetes, cambios de infraestructura cloud y despliegues.
 
 ## 2. Permisos objetivo por rol (Core Agents)

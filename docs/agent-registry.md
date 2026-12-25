@@ -23,4 +23,4 @@ Regla: un componente solo pasa a estado `PROBADO` cuando tiene archivo real, per
 | Skill | `ai-systems` | `opencode/skills/ai-systems/SKILL.md` | RAG, agentes, evals, prompt injection | 4 | PROBADO (Fase 6 T5) |
 | Skill | `cloud-architecture` | `opencode/skills/cloud-architecture/SKILL.md` | AWS/Azure, IAM, costes | 4 | Cargado v2.6.7 |
 | Skill | `devops-engineering` | `opencode/skills/devops-engineering/SKILL.md` | CI/CD, Docker, IaC, observabilidad | 4 | Cargado v2.6.7 |
-| Integracion | OpenBot (`DevMind Scout`) | `openbot/README.md` | sandbox (`D:\dev\devmind-sandbox`) | 5 | Aislado (handoff Markdown ADR-0002) |
+| Integracion | OpenBot (`DevMind Scout`) | `openbot/README.md` | sandbox (`C:\dev\devmind-sandbox`) | 5 | Aislado (handoff Markdown ADR-0002) |

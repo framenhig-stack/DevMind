@@ -5,7 +5,7 @@
 - **Origen:** OpenBot (`DevMind Scout`)
 - **Destino en OpenCode:** `orchestrator` | `explorer` | `developer` | `auditor` | `mentor`
 - **Modo:** Engineering Mode | Learning Mode
-- **Proyecto destino (carpeta exacta):** D:\dev\...
+- **Proyecto destino (carpeta exacta):** C:\dev\mi-proyecto
 - **Skill / Command sugerido:** (ej. `/plan-project`, `api-design`, `ai-systems`, ninguno)
 
 ## 2. Objetivo en 2 lineas
