@@ -1,0 +1,26 @@
+# Secretos y credenciales (nunca versionar)
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.*
+auth.json
+*.local.json
+
+# Configs locales o sensibles de herramientas
+opencode/opencode.json
+.opencode/local/
+openbot/local/
+*.log
+
+# Dependencias y temporales
+node_modules/
+__pycache__/
+.venv/
+dist/
+build/
+.DS_Store
+Thumbs.db
